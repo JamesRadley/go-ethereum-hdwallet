@@ -39,7 +39,7 @@
 
 [[constraint]]
   branch = "master"
-  name = "github.com/tyler-smith/go-bip39"
+  name = "github.com/alexvec/go-bip39"
 
 [prune]
   go-tests = true

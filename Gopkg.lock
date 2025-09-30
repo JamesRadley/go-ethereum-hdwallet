@@ -92,9 +92,9 @@
 
 [[projects]]
   branch = "master"
-  name = "github.com/tyler-smith/go-bip39"
+  name = "github.com/alexvec/go-bip39"
   packages = ["."]
-  revision = "52158e4697b87de16ed390e1bdaf813e581008fa"
+  revision = "d8ba36e554e8724462720242715ab3b10c7bf250"
 
 [[projects]]
   branch = "master"
