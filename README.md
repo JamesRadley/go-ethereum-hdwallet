@@ -8,6 +8,9 @@
 
 # go-ethereum-hdwallet
 
+This repo is a fork of Miguel Mota's ethereum library @v0.1.1. Functionally it is identical but replaces the 
+dependency on the BIP-39 library from Tyler Smith, which has been deleted upstream, with the cloned Alex Vec one.
+
 > Ethereum HD Wallet derivations from [mnemonic] seed in Go (golang). Implements the [go-ethereum](https://github.com/ethereum/go-ethereum) [`accounts.Wallet`](https://github.com/ethereum/go-ethereum/blob/master/accounts/accounts.go) interface.
 
 [![License](http://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/jamesradley/go-ethereum-hdwallet/master/LICENSE)
@@ -23,7 +26,7 @@ go get -u github.com/jamesradley/go-ethereum-hdwallet
 
 ## Documenation
 
-[https://godoc.org/github.com/jamesradley/go-ethereum-hdwallet](https://godoc.org/github.com/miguelmota/go-ethereum-hdwallet)
+[https://godoc.org/github.com/jamesradley/go-ethereum-hdwallet](https://godoc.org/github.com/jamesradley/go-ethereum-hdwallet)
 
 ## Getting started
 
