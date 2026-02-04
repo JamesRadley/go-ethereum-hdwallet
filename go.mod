@@ -6,7 +6,7 @@ toolchain go1.24.6
 
 require (
 	github.com/alexvec/go-bip39 v1.1.0
-	github.com/btcsuite/btcd v0.24.0
+	github.com/btcsuite/btcd v0.24.2
 	github.com/btcsuite/btcd/btcutil v1.1.5
 	github.com/davecgh/go-spew v1.1.1
 	github.com/ethereum/go-ethereum v1.16.8
